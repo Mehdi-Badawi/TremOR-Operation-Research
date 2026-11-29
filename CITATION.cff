@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "TremOR: tremor_screen reference package and public research highlights"
+message: "If you use the tremor_screen reference package, please cite this repository."
+authors:
+  - name: "TremOR Research Group"
+repository-code: "https://github.com/Mehdi-Badawi/TremOR-Operation-Research"
+url: "https://tremorlab.org"
+license: Apache-2.0
+abstract: >-
+  Apache-2.0 reference implementation (tremor_screen) of a tap-screening
+  workflow for engineer-supervised inspection, with high-level public summaries
+  of the TremOR research program on structural stress waves. Benchmark suites,
+  evaluation code, replication scripts, models and manuscripts are not
+  published in this repository; they remain pending institutional clearance.
