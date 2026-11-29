@@ -1,7 +1,7 @@
 # Research highlights
 
 A short, public summary of the TremOR research program. Every figure below is
-taken from the group's verified claims record (baseline commit `427c9751`).
+taken from the group's verified claims record (public summary baseline, November 2026).
 Only the `tremor_screen` package in this repository is released code; the
 rest of the program is described here, not published.
 
