@@ -16,8 +16,9 @@ collaborator availability.
   $268 commercial off-the-shelf 24-bit / 48 kHz contact stack against a
   reference impact-echo instrument on a proposed six-slab matrix.
 - Evaluate against the pre-registered endpoints (contact-slab AUROC of at
-  least 0.80, at least 20% time reduction, no more than 10% review
-  difference) and report the results whether or not they are met.
+  least 0.80, at least 20% total job time reduction, and PE review time
+  increased by no more than 10% relative to the reference workflow, a
+  one-sided cap that does not limit larger savings) and report the results whether or not they are met.
 
 ## Models
 - Fine-tune a small open audio model (well under 10M parameters) and compare

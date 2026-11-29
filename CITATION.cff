@@ -1,13 +1,14 @@
 cff-version: 1.2.0
-title: "TremOR: Structural Stress-Wave & Nondestructive Evaluation Benchmark Suite"
-message: "If you use TremOR protocols, leakage audits, or PhysNDE-Bench v1.0, please cite the project repository."
+title: "TremOR: tremor_screen reference package and public research highlights"
+message: "If you use the tremor_screen reference package, please cite this repository."
 authors:
   - name: "TremOR Research Group"
 repository-code: "https://github.com/Mehdi-Badawi/TremOR-Operation-Research"
 url: "https://tremorlab.org"
 license: Apache-2.0
 abstract: >-
-  Open benchmarks, leakage-controlled evaluation protocols, and physics-informed
-  stress-wave methods for civil infrastructure nondestructive evaluation across
-  flexural sounding (0.3-16 kHz), COTS impact-echo (2-20 kHz), and ultrasonic
-  neural-operator regimes.
+  Apache-2.0 reference implementation (tremor_screen) of a tap-screening
+  workflow for engineer-supervised inspection, with high-level public summaries
+  of the TremOR research program on structural stress waves. Benchmark code,
+  evaluation protocols, models and manuscripts are not published in this
+  repository.

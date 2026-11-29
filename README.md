@@ -42,8 +42,9 @@ Verified milestones:
   removed.
 - **PhysNDE-Bench v1:** 473 catalog entries audited down to 391 field-ready
   non-duplicates.
-- **ElastoWave-NO GFRP pilot:** laboratory composite pilot on public data
-  (DOI `10.5281/zenodo.15640329`).
+- **ElastoWave-NO GFRP pilot:** high-level laboratory composite pilot on a
+  public CC BY 4.0 dataset (DOI `10.5281/zenodo.15640329`); implementation
+  and manuscript remain private.
 - **CausalSHM-Env pilot:** temporal evaluation under environmental shift
   (air temperature vs. mode 1, `r = -0.563`).
 

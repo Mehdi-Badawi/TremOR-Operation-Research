@@ -62,11 +62,11 @@ not claims of detection performance.
 - Source: Radzieński and Zhu, scanning laser Doppler vibrometer chirp
   wavefield on glass-fibre-reinforced polymer, CC BY 4.0,
   DOI `10.5281/zenodo.15640329`.
-- Setup: 512-sample windows (0.4 ms), 44 healthy test rays, 4 defect sectors.
-- Result at the 175 mm ring with `K = 8`: AUC 0.8761 with FE-calibrated
-  pretraining versus 0.8727 from scratch, a descriptive difference of 0.0034.
+- Overview: physics-informed and scratch-trained baselines reached
+  comparable discrimination on this one laboratory composite dataset.
 - Scope: a laboratory composite pilot. It is not evidence about concrete in
   the field.
+- The implementation, detailed settings and manuscript remain private.
 
 ### CausalSHM-Env pilot
 
@@ -90,7 +90,10 @@ Paper 2 compares a low-cost stack against a reference impact-echo instrument.
   with delamination at 25–75 mm depth, plus sound controls, across normal
   weight, high water-cement and lightweight mixes.
 - **Pre-registered endpoints:** contact-slab AUROC of at least 0.80; at least
-  20% total time reduction; no more than a 10% difference in engineer review.
+  20% total job time reduction, and a one-sided cap on Professional Engineer
+  (PE) review time: at most a 10% increase relative to the reference
+  workflow. Larger review-time savings are acceptable; the cap does not limit
+  them.
 
 ## What stays private
 
