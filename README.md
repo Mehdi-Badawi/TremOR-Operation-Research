@@ -1,5 +1,9 @@
 # TremOR: hearing the damage we can't see
 
+**Lab portal:** [tremorlab.org](https://tremorlab.org) — interactive Impact-Echo
+Physics Explorer, 1-page Technical Collaboration Brief and 6-slide Overview
+Deck. **Contact:** [contact@tremorlab.org](mailto:contact@tremorlab.org)
+
 Building inspectors have found hidden damage for generations by tapping a
 surface and listening for a change in the sound. It takes years of practice,
 and once the inspection is over there is usually no recording anyone can go
@@ -17,6 +21,34 @@ plaster, tile and drywall follow, each with its own validation.
 > calibration and grouped evaluation are built and tested here. The bundled
 > demos use synthetic taps; the JSON from `tremor-screen` labels its scores
 > `"score_reference": "synthetic_taps_only"`.
+
+## Research Program & Selected Highlights
+
+TremOR studies structural stress waves across three frequency regimes. The
+`tremor_screen` package in this repository covers the first; the others
+define the wider research program. Details and exact figures are in
+[docs/RESEARCH-HIGHLIGHTS.md](docs/RESEARCH-HIGHLIGHTS.md).
+
+| Regime | Band | Sensing | Within a 24 kHz COTS Nyquist? |
+| --- | --- | --- | --- |
+| I · Flexural sounding | 0.3–16 kHz | Phone microphone, low-cost contact piezo, hammer strike | Yes |
+| II · Impact-echo | 2–20 kHz | 24-bit / 48 kHz ADC with contact piezo | Yes |
+| III · Ultrasonic / coda | 50–500+ kHz | Dedicated transducers, scanning laser vibrometry | No (university collaboration path) |
+
+Verified milestones:
+
+- **Paper 1 leakage audit:** 5,370 parsed impact-echo records reduce to 3,543
+  globally unique waveforms once duplicates and cross-corpus copies are
+  removed.
+- **PhysNDE-Bench v1:** 473 catalog entries audited down to 391 field-ready
+  non-duplicates.
+- **ElastoWave-NO GFRP pilot:** laboratory composite pilot on public data
+  (DOI `10.5281/zenodo.15640329`).
+- **CausalSHM-Env pilot:** temporal evaluation under environmental shift
+  (air temperature vs. mode 1, `r = -0.563`).
+
+Active research models and manuscripts stay private until formal review and
+clearance. The public, Apache-2.0 code is the `tremor_screen` package below.
 
 ## How it works
 
