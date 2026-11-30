@@ -47,9 +47,14 @@ Verified milestones:
   and manuscript remain private.
 - **CausalSHM-Env pilot:** temporal evaluation under environmental shift
   (air temperature vs. mode 1, `r = -0.563`).
+- **Multimodal civil NDE/SHM scorecard:** 6 committed bundles across 9
+  modality arms audited to strict 3-state outputs (`4 flagged for follow-up`,
+  `1 not flagged`, `4 insufficient evidence` under `n >= 3` sufficiency).
 
-Active research models and manuscripts stay private until formal review and
-clearance. The public, Apache-2.0 code is the `tremor_screen` package below.
+Internal manuscript drafts (Paper 1, PhysNDE-Bench v1, ElastoWave-NO) and
+synthetic methodology calibration harnesses remain private until formal
+review and institutional clearance. The public, Apache-2.0 code is the
+`tremor_screen` package below.
 
 ## How it works
 

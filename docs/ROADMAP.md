@@ -14,7 +14,9 @@ collaborator availability.
 ## Field validation
 - Run the pre-registered Paper 2 protocol once clearance is granted: a
   $268 commercial off-the-shelf 24-bit / 48 kHz contact stack against a
-  reference impact-echo instrument on a proposed six-slab matrix.
+  reference impact-echo instrument on a proposed six-slab matrix, verifying
+  usable passband below the 24 kHz Nyquist ceiling and locking any dated
+  geometry amendment before casting.
 - Evaluate against the pre-registered endpoints (contact-slab AUROC of at
   least 0.80, at least 20% total job time reduction, and PE review time
   increased by no more than 10% relative to the reference workflow, a
