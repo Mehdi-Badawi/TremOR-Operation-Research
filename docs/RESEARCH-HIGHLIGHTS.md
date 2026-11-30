@@ -38,9 +38,12 @@ path for bilateral specimen collaborations with university labs.
   and 0.6689 in the common band, against a majority-class chance of 0.5159.
   Corpus identity is a usable shortcut, which is why splits must be grouped.
 
-Two further claims (a conformal proxy on archives not yet extracted, and a
-zero-shot transfer test) are still pending real-data runs and are not
-reported here.
+Working manuscript drafts for Paper 1, PhysNDE-Bench v1 and ElastoWave-NO are
+assembled internally but remain unpublished pending institutional clearance.
+Two Paper 1 analyses (a conformal proxy on archives not yet extracted, and a
+zero-shot transfer test) remain unexecuted (`PENDING_REAL_DATA_RUN`) after an
+automated runner verified manifest SHA-256 metadata and logged a blocked-host
+download receipt; neither result is reported here.
 
 ### PhysNDE-Bench v1: catalog audit
 
@@ -74,6 +77,31 @@ Strict temporal forward-chaining evaluation under environmental shift.
 On FLOOD-SHAB, air temperature correlates with mode 1 at `r = -0.563`. A real
 fracture case from Vänersborg provides 8 healthy and 6 damaged events.
 
+### Multimodal civil NDE and SHM receipt scorecard
+
+Across six committed benchmark receipt bundles covering nine civil NDE and
+monitoring modality arms (with author corrections treated as authoritative
+over initial summaries):
+- **Three-state outcomes:** 4 `flagged for follow-up`, 1 `not flagged`, and
+  4 `insufficient evidence` (no standalone structural safety or acceptance
+  verdicts).
+- **Physical-group sufficiency & collapse detection:** Enforcing
+  `n_specimens >= 3` assigns `insufficient evidence` to the 2-slab GPR
+  pavement arm (`sensitivity = 0.00`, 100.0% not-flagged majority collapse)
+  and to three staged runs missing a committed `metrics.json` receipt
+  (facade RGB-IR alignment, MEMS IoT shear-frame vibration SHM, and a
+  non-civil metallic fatigue set).
+- **Conformal & target audits:** Concrete SONREB (`n=53`, R² 0.446, PICP90
+  0.899, lab-to-in-situ gap `-0.1173`), UPV (`n=88`, R² 0.265, PICP90 0.848,
+  gap `-0.0048`), rebound hammer (`n=85`, R² 0.299, PICP90 0.823, gap
+  `+0.0366`), and masonry sonic pulse velocity (`n=8`, R² `-0.091`, circular
+  arrival-time target) are flagged for recalibration follow-up. Timber boards
+  (`n=81`, R² 0.935, PICP90 0.951) are not flagged, with non-independent board
+  reuse documented for derived assemblies.
+- Separate calibrated synthetic domain-shift and self-supervised pretraining
+  harnesses are maintained strictly for controlled methodology testing and are
+  never mixed into real held-out evaluation scores.
+
 ## Pre-registered field protocol (`PRE-REGISTERED`)
 
 **Status: awaiting institutional clearance.** No slabs have been cast and no
@@ -93,7 +121,11 @@ Paper 2 compares a low-cost stack against a reference impact-echo instrument.
   20% total job time reduction, and a one-sided cap on Professional Engineer
   (PE) review time: at most a 10% increase relative to the reference
   workflow. Larger review-time savings are acceptable; the cap does not limit
-  them.
+  them. Operating at 48 kHz sets a 24 kHz Nyquist limit, with any 20–22 kHz
+  anti-aliasing roll-off treated as an unmeasured hardware assumption to
+  verify on the selected interface and contact sensor. Any adoption of an
+  alternate single-batch slab geometry requires a dated preregistration
+  amendment prior to casting.
 
 ## What stays private
 

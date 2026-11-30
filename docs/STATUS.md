@@ -20,9 +20,16 @@ been measured with this package; see [LIMITATIONS.md](LIMITATIONS.md).
 Benchmark and audit results for the wider program are summarised in
 [RESEARCH-HIGHLIGHTS.md](RESEARCH-HIGHLIGHTS.md) and on
 [tremorlab.org](https://tremorlab.org):
-- Group-disjoint leakage audit of public impact-echo corpora.
+- Group-disjoint leakage audit of public impact-echo corpora (download
+  verification receipt logged for unexecuted external runs).
 - PhysNDE-Bench v1 catalog audit.
 - Laboratory composite (GFRP) and environmental-shift pilots.
+- Multimodal civil NDE and SHM receipt scorecard (6 committed bundles,
+  9 modality arms: 4 flagged for follow-up, 1 not flagged, 4 insufficient
+  evidence).
+- Internal manuscript drafts assembled for Paper 1, PhysNDE-Bench v1 and
+  ElastoWave-NO (unpublished); separate synthetic methodology benchmarks
+  remain isolated from real evaluation records.
 
 Benchmark and manuscript code is released only after institutional
 clearance.
@@ -30,7 +37,9 @@ clearance.
 ## Pre-registered, awaiting clearance
 - Field protocol for a $268, 24-bit / 48 kHz commercial off-the-shelf
   contact-sensor stack, compared with a reference impact-echo instrument on
-  a proposed six-slab matrix. Slab casting and field timing have not started.
+  a proposed six-slab matrix. Slab casting and field timing have not started;
+  measured passband characterization below the 24 kHz Nyquist ceiling and
+  any dated single-batch geometry amendment occur prior to casting.
 
 ## In development
 - Phone app for recording, material labelling and the per-spot map.

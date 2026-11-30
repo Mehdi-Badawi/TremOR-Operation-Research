@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "TremOR: tremor_screen reference package and public research highlights"
 message: "If you use the tremor_screen reference package, please cite this repository."
 authors:
-  - name: "TremOR Research Group"
+  - name: "TremOR Operation Research Group"
 repository-code: "https://github.com/Mehdi-Badawi/TremOR-Operation-Research"
 url: "https://tremorlab.org"
 license: Apache-2.0
