@@ -177,6 +177,15 @@ the CSV path and PNG path.
 See [docs/STATUS.md](docs/STATUS.md) for what exists today and
 [docs/ROADMAP.md](docs/ROADMAP.md) for what comes next.
 
+## Public Preprints (Papers 1–4, Version 2)
+
+Four verified public preprints on retrospective FHWA National Bridge Inventory (NBI) conformal screening and risk triage are included under `papers/` alongside their standalone standard-library verifiers (`python papers/paper-<N>/paper<N>_verify.py`) and recorded verification outputs (`"operational_verdict": "insufficient evidence"`, not an operational structural safety determination):
+
+- **Paper 1 — Jurisdiction-Clustered Uncertainty Sets:** [papers/paper-1/](papers/paper-1/) | [tremorlab.org/papers/paper-1.html](https://tremorlab.org/papers/paper-1.html)
+- **Paper 2 — Lower-Tail-Weighted Hierarchical Calibration vs Fixed-Budget Recall:** [papers/paper-2/](papers/paper-2/) | [tremorlab.org/papers/paper-2.html](https://tremorlab.org/papers/paper-2.html)
+- **Paper 3 — Decoupled Two-Stage Structural Risk Triage & Asymmetric Conformal Screening:** [papers/paper-3/](papers/paper-3/) | [tremorlab.org/papers/paper-3.html](https://tremorlab.org/papers/paper-3.html)
+- **Paper 4 — Climatic Distribution Shift & Adaptive Two-Stage Conformal Triage:** [papers/paper-4/](papers/paper-4/) | [tremorlab.org/papers/paper-4.html](https://tremorlab.org/papers/paper-4.html)
+
 ## Licence
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
