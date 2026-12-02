@@ -1,0 +1,355 @@
+{
+  "headline_counts": {
+    "aci_coverage": 1,
+    "aci_poor_recall": 1,
+    "and_alert_rate": 1,
+    "and_precision": 1,
+    "and_recall": 1,
+    "jurisdictions_at_target": 1,
+    "m4_overall_coverage": 1,
+    "m7b_overall_coverage": 1,
+    "m7c_alert_rate": 1,
+    "m7c_mean_size": 4,
+    "m7c_overall_coverage": 4,
+    "m7c_precision": 1,
+    "m7c_recall": 4,
+    "m7c_worst_cell": 2,
+    "macro_recall_m7c_ranking": 1,
+    "macro_recall_ridge": 1,
+    "or_alert_rate": 1,
+    "or_precision": 1,
+    "or_recall": 1,
+    "pennsylvania_common_count": 6,
+    "pennsylvania_native_count": 6,
+    "ridge10_alert_rate": 1,
+    "ridge10_lift": 1,
+    "ridge10_precision": 1,
+    "ridge10_recall": 1,
+    "ridge20_alert_rate": 1,
+    "ridge20_precision": 1,
+    "ridge20_recall": 1,
+    "worst_cell_range": 1
+  },
+  "headline_metrics": {
+    "aci_coverage": "87.279%",
+    "aci_poor_recall": "58.355%",
+    "and_alert_rate": "7.911%",
+    "and_precision": "34.282%",
+    "and_recall": "32.403%",
+    "jurisdictions_at_target": "14.4 of 16",
+    "m4_overall_coverage": "86.894%",
+    "m7b_overall_coverage": "87.079%",
+    "m7c_alert_rate": "24.705%",
+    "m7c_mean_size": "2.872",
+    "m7c_overall_coverage": "87.880%",
+    "m7c_precision": "21.556%",
+    "m7c_recall": "60.668%",
+    "m7c_worst_cell": "80.240%",
+    "macro_recall_m7c_ranking": "33.655%",
+    "macro_recall_ridge": "39.844%",
+    "or_alert_rate": "26.798%",
+    "or_precision": "21.409%",
+    "or_recall": "65.887%",
+    "pennsylvania_common_count": "19331",
+    "pennsylvania_native_count": "19333",
+    "ridge10_alert_rate": "10.005%",
+    "ridge10_lift": "3.760",
+    "ridge10_precision": "31.398%",
+    "ridge10_recall": "37.623%",
+    "ridge20_alert_rate": "5.005%",
+    "ridge20_precision": "38.050%",
+    "ridge20_recall": "22.851%",
+    "worst_cell_range": "73.712% to 86.197%"
+  },
+  "manuscript_file": "PAPER3_MANUSCRIPT.md",
+  "manuscript_sha256": "e225014c7baa304e8b13e26b9c34d92eb3c7405024383e88364ec7d578c7f16b",
+  "operational_verdict": "insufficient evidence",
+  "original_replay": {
+    "note": "Original replay verified four source JSON files and four companion reports at two digit caps.",
+    "runs": [
+      {
+        "digit_cap": 4300,
+        "result": "PASS"
+      },
+      {
+        "digit_cap": 640,
+        "result": "PASS"
+      }
+    ],
+    "tests_per_cap": 7
+  },
+  "paper": 3,
+  "release": "v2 public release",
+  "source_sha256": {
+    "track16": "479329e3d29512ff8368e456b0cf7e51c7e4466dbb9847dc97b723294a08c700",
+    "track17": "48580aaef18e155a4f009a5c475f446a4411ccb5fdd59f71ffe85334c2faa516",
+    "track19": "ff9337965cf85ff0485d6c958d46769ee84a474b9f9d56dad18ee57399db281c",
+    "track20": "788070fda67d90e36222be725cce2cd3e8da1a06f2aa31f2e8b3c809ce1bd6c3"
+  },
+  "standing_rule_7": "Standing Rule (7): results are retrospective benchmark evidence on public FHWA National Bridge Inventory records. They support no bridge-specific, load-posting, inspection-priority or intervention decision. Operational verdict: insufficient evidence.",
+  "tables": [
+    {
+      "name": "operating_points",
+      "rows": [
+        [
+          "Policy",
+          "Poor recall",
+          "Alert rate",
+          "Precision",
+          "Lift"
+        ],
+        [
+          "Ridge top decile",
+          "37.623%",
+          "10.005%",
+          "31.398%",
+          "3.760"
+        ],
+        [
+          "Ridge top twentieth",
+          "22.851%",
+          "5.005%",
+          "38.050%",
+          "4.565"
+        ],
+        [
+          "M7c Poor alert",
+          "60.668%",
+          "24.705%",
+          "21.556%",
+          "2.574"
+        ],
+        [
+          "Ridge top decile OR M7c",
+          "65.887%",
+          "26.798%",
+          "21.409%",
+          "2.556"
+        ],
+        [
+          "Ridge top decile AND M7c",
+          "32.403%",
+          "7.911%",
+          "34.282%",
+          "4.105"
+        ]
+      ]
+    },
+    {
+      "name": "native_cohort_sets",
+      "rows": [
+        [
+          "Model",
+          "Overall coverage",
+          "Worst cell",
+          "Mean size",
+          "Poor set recall"
+        ],
+        [
+          "M4",
+          "86.894%",
+          "80.364%",
+          "2.748",
+          "Unavailable"
+        ],
+        [
+          "M7b",
+          "87.079%",
+          "80.427%",
+          "2.793",
+          "55.041%"
+        ],
+        [
+          "M7c",
+          "87.880%",
+          "80.240%",
+          "2.872",
+          "60.668%"
+        ]
+      ]
+    },
+    {
+      "name": "adaptive_arrival",
+      "rows": [
+        [
+          "Arrival order",
+          "Method",
+          "Coverage",
+          "Poor recall",
+          "Size",
+          "SD (pp)",
+          "Shortfall (pp)",
+          "Attainment"
+        ],
+        [
+          "Alphabetical",
+          "M7c",
+          "87.880%",
+          "60.668%",
+          "2.872",
+          "5.293",
+          "0.150",
+          "14.400"
+        ],
+        [
+          "Alphabetical",
+          "ACI gamma 0.05",
+          "87.279%",
+          "58.355%",
+          "2.806",
+          "5.500",
+          "0.150",
+          "14.100"
+        ],
+        [
+          "Lowest static coverage first",
+          "M7c",
+          "87.880%",
+          "60.668%",
+          "2.872",
+          "5.293",
+          "4.923",
+          "14.400"
+        ],
+        [
+          "Lowest static coverage first",
+          "ACI gamma 0.05",
+          "87.571%",
+          "59.804%",
+          "2.837",
+          "5.050",
+          "4.923",
+          "14.400"
+        ]
+      ]
+    },
+    {
+      "name": "pennsylvania_bridges",
+      "rows": [
+        [
+          "Structure number",
+          "Design",
+          "Deck / super / sub",
+          "M7c cell"
+        ],
+        [
+          "000000000015269",
+          "19",
+          "7 / 6 / 7",
+          "State/NHS Pre-1976 Simple"
+        ],
+        [
+          "000000000067564",
+          "19",
+          "8 / 8 / 8",
+          "State/NHS 1976+ Simple"
+        ]
+      ]
+    },
+    {
+      "name": "pennsylvania_counts",
+      "rows": [
+        [
+          "Split seed",
+          "Common count",
+          "Native count",
+          "Common covered",
+          "Native covered"
+        ],
+        [
+          "2",
+          "19331",
+          "19333",
+          "16764",
+          "16766"
+        ],
+        [
+          "5",
+          "19331",
+          "19333",
+          "17239",
+          "17241"
+        ],
+        [
+          "8",
+          "19331",
+          "19333",
+          "17435",
+          "17437"
+        ]
+      ]
+    },
+    {
+      "name": "table_6",
+      "rows": [
+        [
+          "Structure number",
+          "Design",
+          "Deck / super / sub",
+          "M7c cell"
+        ],
+        [
+          "000000000015269",
+          "19",
+          "7 / 6 / 7",
+          "State/NHS Pre-1976 Simple"
+        ],
+        [
+          "000000000067564",
+          "19",
+          "8 / 8 / 8",
+          "State/NHS 1976+ Simple"
+        ]
+      ]
+    },
+    {
+      "name": "table_7",
+      "rows": [
+        [
+          "Split seed",
+          "Common count",
+          "Native count",
+          "Common covered",
+          "Native covered"
+        ],
+        [
+          "2",
+          "19331",
+          "19333",
+          "16764",
+          "16766"
+        ],
+        [
+          "5",
+          "19331",
+          "19333",
+          "17239",
+          "17241"
+        ],
+        [
+          "8",
+          "19331",
+          "19333",
+          "17435",
+          "17437"
+        ]
+      ]
+    }
+  ],
+  "title": "Decoupled Two-Stage Structural Risk Triage and Asymmetric Conformal Safety Screening Across 52 FHWA NBI Jurisdictions",
+  "verified_claim_blocks": {
+    "abstract_limit": "With at most 16 jurisdictions, even perfect attainment cannot clear 0.80. At n = 16, 0.8 raised to 16 is 0.0281 (rounded), above the 0.025 tail of the two-sided 95% interval. Smaller samples only increase this tail probability. Thus clearance is mechanically impossible until at least 17 jurisdictions. A genuinely one-sided 95% lower bound allocates 0.05 to one tail and can clear at this sample size. Every archived split yields insufficient evidence because none meets the separate upper-endpoint condition for follow-up.",
+    "adaptive": "| Arrival order | Method | Coverage | Poor recall | Size | SD (pp) | Shortfall (pp) | Attainment |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Alphabetical | M7c | 87.880% | 60.668% | 2.872 | 5.293 | 0.150 | 14.400 |\n| Alphabetical | ACI gamma 0.05 | 87.279% | 58.355% | 2.806 | 5.500 | 0.150 | 14.100 |\n| Lowest static coverage first | M7c | 87.880% | 60.668% | 2.872 | 5.293 | 4.923 | 14.400 |\n| Lowest static coverage first | ACI gamma 0.05 | 87.571% | 59.804% | 2.837 | 5.050 | 4.923 | 14.400 |",
+    "bridges": "| Structure number | Design | Deck / super / sub | M7c cell |\n| --- | --- | --- | --- |\n| 000000000015269 | 19 | 7 / 6 / 7 | State/NHS Pre-1976 Simple |\n| 000000000067564 | 19 | 8 / 8 / 8 | State/NHS 1976+ Simple |",
+    "common_sets": "The three M7c set-bearing policies each had mean overall coverage 87.880%, mean worst-cell coverage 80.240%, and mean set size 2.872 ratings. The mean number of jurisdictions at target coverage was 14.4 of 16. Worst-cell coverage ranged from 73.712% to 86.197% across splits. The field/bridge operational verdict is insufficient evidence.",
+    "folds": "The 10 archived splits each partitioned 52 jurisdictions into 24 training, 12 calibration, and 16 evaluation jurisdictions. Each jurisdiction appeared in evaluation 3 or 4 times.",
+    "macro_recall": "Jurisdiction-averaged top-decile recall was 39.844% for Track 16 Ridge and 33.655% for the Track 17 M7c training-stratum ranking.",
+    "native_sets": "| Model | Overall coverage | Worst cell | Mean size | Poor set recall |\n| --- | --- | --- | --- | --- |\n| M4 | 86.894% | 80.364% | 2.748 | Unavailable |\n| M7b | 87.079% | 80.427% | 2.793 | 55.041% |\n| M7c | 87.880% | 80.240% | 2.872 | 60.668% |",
+    "operating_points": "| Policy | Poor recall | Alert rate | Precision | Lift |\n| --- | --- | --- | --- | --- |\n| Ridge top decile | 37.623% | 10.005% | 31.398% | 3.760 |\n| Ridge top twentieth | 22.851% | 5.005% | 38.050% | 4.565 |\n| M7c Poor alert | 60.668% | 24.705% | 21.556% | 2.574 |\n| Ridge top decile OR M7c | 65.887% | 26.798% | 21.409% | 2.556 |\n| Ridge top decile AND M7c | 32.403% | 7.911% | 34.282% | 4.105 |",
+    "pennsylvania": "| Split seed | Common count | Native count | Common covered | Native covered |\n| --- | --- | --- | --- | --- |\n| 2 | 19331 | 19333 | 16764 | 16766 |\n| 5 | 19331 | 19333 | 17239 | 17241 |\n| 8 | 19331 | 19333 | 17435 | 17437 |",
+    "protocol": "The historical 2024 public NBI cohort contains unique, nonborder type-1 records with numeric deck, superstructure, and substructure ratings (Items 58, 59 and 60). The response is the minimum of those ratings. Poor comprises ratings 0 through 4. An M7c alert occurs when the set contains a Poor rating. Sets contain eligible integers from 0 through 9. The common cohort joins on jurisdiction and stripped structure number. The Track 16 design filter uses item 043B. The Ridge budgets are ceil(N/10) and ceil(N/20) for a jurisdiction with N bridges.\n\nTrack 17 fit the 10th and 90th conditional percentiles. Its hierarchical methods used within-jurisdiction 80th percentiles and parent shrinkage with 30 pseudo-observations. A group required 30 bridges per contributing jurisdiction and at least 4 qualifying jurisdictions. For J qualifying jurisdictions the outer rank was ceil(0.8(J+1)). M7c uses max((L-y)/2, y-U) for lower and upper estimates L and U and floors the final correction at zero. Training strata used ownership, era, continuity, construction decade, and structure material code.",
+    "rule_confidence": "Standing Rule (7) uses two-sided 95% exact Clopper-Pearson intervals for jurisdiction-level attainment. With at most 16 jurisdictions, even perfect attainment cannot clear 0.80. At n = 16, 0.8 raised to 16 is 0.0281 (rounded), above the 0.025 tail of the two-sided 95% interval. Smaller samples only increase this tail probability. Thus clearance is mechanically impossible until at least 17 jurisdictions. A genuinely one-sided 95% lower bound allocates 0.05 to one tail and can clear at this sample size. Every archived split yields insufficient evidence because none meets the separate upper-endpoint condition for follow-up.",
+    "target": "The empirical coverage target was 80%.",
+    "title": "# Decoupled Two-Stage Structural Risk Triage and Asymmetric Conformal Safety Screening Across 52 FHWA NBI Jurisdictions"
+  }
+}

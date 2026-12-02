@@ -1,0 +1,275 @@
+{
+  "headline_counts": {
+    "conjunction_seed": 1,
+    "m2_abs_gap_pp": 2,
+    "m2_worst": 1,
+    "m3_worst": 1,
+    "m4_abs_gap_pp": 2,
+    "m4_worst": 3,
+    "m5_worst": 1,
+    "m6a_worst": 1,
+    "m6b_smaller_splits": 2,
+    "m6b_worst": 3,
+    "m6b_worst_at_least_80_splits": 1,
+    "mean_paired_size_change": 2,
+    "track10_covered": 1,
+    "track11_covered": 1,
+    "track12_covered": 1,
+    "track13_local_coverage": 1,
+    "track13_state_coverage": 1,
+    "track14_cell_gap_pp": 1,
+    "track14_pooled_gap_pp": 1,
+    "track15_overall_coverage": 1
+  },
+  "headline_metrics": {
+    "conjunction_seed": "seed 9",
+    "m2_abs_gap_pp": "1.93",
+    "m2_worst": "0.6998",
+    "m3_worst": "0.7806",
+    "m4_abs_gap_pp": "3.04",
+    "m4_worst": "0.8036",
+    "m5_worst": "0.7939",
+    "m6a_worst": "0.7848",
+    "m6b_smaller_splits": "4/10 splits",
+    "m6b_worst": "0.7715",
+    "m6b_worst_at_least_80_splits": "4 splits",
+    "mean_paired_size_change": "-0.0027",
+    "track10_covered": "166647 of 189984",
+    "track11_covered": "137897 of 141086",
+    "track12_covered": "134411 of 154690",
+    "track13_local_coverage": "85.90%",
+    "track13_state_coverage": "93.96%",
+    "track14_cell_gap_pp": "1.92",
+    "track14_pooled_gap_pp": "5.59",
+    "track15_overall_coverage": "89.07%"
+  },
+  "manuscript_file": "PAPER1_MANUSCRIPT.md",
+  "manuscript_sha256": "74ada62637210d73f662f639617f8c0d2fc1e53548c1329a257b155517699d17",
+  "operational_verdict": "insufficient evidence",
+  "original_replay": {
+    "note": "Original replay verified archived outputs at two integer digit caps.",
+    "runs": [
+      {
+        "digit_cap": 4300,
+        "result": "PASS"
+      },
+      {
+        "digit_cap": 640,
+        "result": "PASS"
+      }
+    ],
+    "tests_per_cap": 4
+  },
+  "paper": 1,
+  "release": "v2 public release",
+  "source_sha256": {
+    "track10": "e93b668c28992a03ce5a19516d5157e843f13d9d5019dc39cb68e4ecaf06ea1d",
+    "track11": "c7e7bd8a2c5aef373652c957a23a9f0047b894424226cbff38eb5c42aea230de",
+    "track12": "effa557058cf9c8f1249cc2268ba59efdbb2d700844d3e1a2a96bdffb77bceed",
+    "track13": "7d12dcb5da4ad402bf41b703e8819e86b4837c272a8b407243329edb92077a52",
+    "track14": "2a899bc2704074d7fd62e2191d11557111f4abd82ac31ab9107ecaefad1e261d",
+    "track15": "10b92accd70a036ed3cd39439c8555e2f041d563f5bdd6ccf87d4725c392a2ca",
+    "track16": "479329e3d29512ff8368e456b0cf7e51c7e4466dbb9847dc97b723294a08c700"
+  },
+  "standing_rule_7": "Standing Rule (7): results are retrospective benchmark evidence on public FHWA National Bridge Inventory records. They support no bridge-specific, load-posting, inspection-priority or intervention decision. Operational verdict: insufficient evidence.",
+  "tables": [
+    {
+      "name": "cross_split_summary",
+      "rows": [
+        [
+          "Method",
+          "Overall",
+          "Worst",
+          "SD",
+          "Gap",
+          "Abs gap",
+          "Size"
+        ],
+        [
+          "M2",
+          "0.7816",
+          "0.6998",
+          "0.0402",
+          "0.1226",
+          "1.93",
+          "2.2138"
+        ],
+        [
+          "M3",
+          "0.8529",
+          "0.7806",
+          "0.0302",
+          "5.8823",
+          "5.88",
+          "2.6173"
+        ],
+        [
+          "M4",
+          "0.8689",
+          "0.8036",
+          "0.0344",
+          "-1.4651",
+          "3.04",
+          "2.7478"
+        ],
+        [
+          "M5",
+          "0.8676",
+          "0.7939",
+          "0.0329",
+          "-0.3488",
+          "1.94",
+          "2.7551"
+        ],
+        [
+          "M6a",
+          "0.8630",
+          "0.7848",
+          "0.0663",
+          "0.6830",
+          "2.51",
+          "2.7089"
+        ],
+        [
+          "M6b",
+          "0.8657",
+          "0.7715",
+          "0.0466",
+          "0.7662",
+          "1.62",
+          "2.7451"
+        ]
+      ]
+    },
+    {
+      "name": "paired_m4_vs_m6b",
+      "rows": [
+        [
+          "Seed",
+          "M4 worst",
+          "M6b worst",
+          "Size change",
+          "Attaining"
+        ],
+        [
+          "0",
+          "0.8128",
+          "0.7109",
+          "-0.1994",
+          "15"
+        ],
+        [
+          "1",
+          "0.7700",
+          "0.7523",
+          "-0.0980",
+          "12"
+        ],
+        [
+          "2",
+          "0.8025",
+          "0.8074",
+          "+0.0803",
+          "14"
+        ],
+        [
+          "3",
+          "0.8037",
+          "0.7775",
+          "+0.0840",
+          "15"
+        ],
+        [
+          "4",
+          "0.7588",
+          "0.7763",
+          "+0.0495",
+          "11"
+        ],
+        [
+          "5",
+          "0.8476",
+          "0.8101",
+          "+0.1247",
+          "16"
+        ],
+        [
+          "6",
+          "0.7938",
+          "0.6808",
+          "+0.0303",
+          "14"
+        ],
+        [
+          "7",
+          "0.7590",
+          "0.7642",
+          "-0.0565",
+          "12"
+        ],
+        [
+          "8",
+          "0.8517",
+          "0.8114",
+          "+0.0520",
+          "16"
+        ],
+        [
+          "9",
+          "0.8365",
+          "0.8246",
+          "-0.0939",
+          "16"
+        ]
+      ]
+    },
+    {
+      "name": "standing_rule_7_verdict_counts",
+      "rows": [
+        [
+          "Method",
+          "Flagged",
+          "Insufficient evidence",
+          "Not flagged"
+        ],
+        [
+          "M2",
+          "8",
+          "2",
+          "0"
+        ],
+        [
+          "M3",
+          "2",
+          "8",
+          "0"
+        ],
+        [
+          "M4",
+          "0",
+          "10",
+          "0"
+        ],
+        [
+          "M5",
+          "0",
+          "10",
+          "0"
+        ],
+        [
+          "M6a",
+          "0",
+          "10",
+          "0"
+        ],
+        [
+          "M6b",
+          "0",
+          "10",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "title": "Jurisdiction-clustered uncertainty sets for bridge condition ratings in the FHWA National Bridge Inventory"
+}

@@ -1,0 +1,152 @@
+{
+  "headline_counts": {
+    "decile_recall_m7": 4,
+    "m4_mean_size": 1,
+    "m6a_mean_size": 1,
+    "m6b_mean_size": 1,
+    "m7a_cell_min": 1,
+    "m7a_coverage": 1,
+    "m7a_flagged_splits": 1,
+    "m7a_set_recall": 1,
+    "m7a_size": 1,
+    "m7b_cell_min": 1,
+    "m7b_coverage": 1,
+    "m7b_set_recall": 2,
+    "m7b_size": 1,
+    "m7c_alert_rate": 2,
+    "m7c_cell_min": 1,
+    "m7c_coverage": 2,
+    "m7c_precision": 2,
+    "m7c_set_recall": 3,
+    "m7c_size": 1,
+    "ridge_alert_rate": 2,
+    "ridge_jurisdiction_recall": 3,
+    "ridge_pooled_recall": 2,
+    "ridge_precision": 2,
+    "track15_m2_coverage": 1,
+    "track15_m3_coverage": 1,
+    "track15_m4_coverage": 1,
+    "track15_m5_coverage": 1
+  },
+  "headline_metrics": {
+    "decile_recall_m7": "33.66%",
+    "m4_mean_size": "2.7478",
+    "m6a_mean_size": "2.7089",
+    "m6b_mean_size": "2.7451",
+    "m7a_cell_min": "65.69%",
+    "m7a_coverage": "78.56%",
+    "m7a_flagged_splits": "6 splits",
+    "m7a_set_recall": "35.91%",
+    "m7a_size": "2.2923",
+    "m7b_cell_min": "80.43%",
+    "m7b_coverage": "87.08%",
+    "m7b_set_recall": "55.04%",
+    "m7b_size": "2.7933",
+    "m7c_alert_rate": "24.70%",
+    "m7c_cell_min": "80.24%",
+    "m7c_coverage": "87.88%",
+    "m7c_precision": "21.56%",
+    "m7c_set_recall": "60.67%",
+    "m7c_size": "2.8723",
+    "ridge_alert_rate": "10.00%",
+    "ridge_jurisdiction_recall": "39.84%",
+    "ridge_pooled_recall": "37.62%",
+    "ridge_precision": "31.40%",
+    "track15_m2_coverage": "79.61%",
+    "track15_m3_coverage": "84.86%",
+    "track15_m4_coverage": "89.07%",
+    "track15_m5_coverage": "87.52%"
+  },
+  "manuscript_file": "PAPER2_MANUSCRIPT.md",
+  "manuscript_sha256": "0b2bf9db043ed584a81caff13f61eec90bffa0410a027573c54a0c1022d1c825",
+  "operational_verdict": "insufficient evidence",
+  "original_replay": {
+    "note": "Original replay verified archived outputs at two integer digit caps.",
+    "runs": [
+      {
+        "digit_cap": 4300,
+        "result": "PASS"
+      },
+      {
+        "digit_cap": 640,
+        "result": "PASS"
+      }
+    ],
+    "tests_per_cap": 4
+  },
+  "paper": 2,
+  "release": "v2 public release",
+  "source_sha256": {
+    "track15": "10b92accd70a036ed3cd39439c8555e2f041d563f5bdd6ccf87d4725c392a2ca",
+    "track16": "479329e3d29512ff8368e456b0cf7e51c7e4466dbb9847dc97b723294a08c700",
+    "track17": "48580aaef18e155a4f009a5c475f446a4411ccb5fdd59f71ffe85334c2faa516",
+    "track20": "788070fda67d90e36222be725cce2cd3e8da1a06f2aa31f2e8b3c809ce1bd6c3"
+  },
+  "standing_rule_7": "Standing Rule (7): results are retrospective benchmark evidence on public FHWA National Bridge Inventory records. They support no bridge-specific, load-posting, inspection-priority or intervention decision. Operational verdict: insufficient evidence.",
+  "tables": [
+    {
+      "name": "held_out_performance",
+      "rows": [
+        [
+          "Model",
+          "Coverage",
+          "Cell minimum",
+          "Size",
+          "Set recall",
+          "Decile recall"
+        ],
+        [
+          "M7a",
+          "78.56%",
+          "65.69%",
+          "2.2923",
+          "35.91%",
+          "33.66%"
+        ],
+        [
+          "M7b",
+          "87.08%",
+          "80.43%",
+          "2.7933",
+          "55.04%",
+          "33.66%"
+        ],
+        [
+          "M7c",
+          "87.88%",
+          "80.24%",
+          "2.8723",
+          "60.67%",
+          "33.66%"
+        ]
+      ]
+    },
+    {
+      "name": "policy_comparison",
+      "rows": [
+        [
+          "Policy",
+          "Alert rate",
+          "Precision",
+          "Pooled recall",
+          "Jurisdiction recall"
+        ],
+        [
+          "M7c set",
+          "24.70%",
+          "21.56%",
+          "60.67%",
+          "--"
+        ],
+        [
+          "Ridge top-decile",
+          "10.00%",
+          "31.40%",
+          "37.62%",
+          "39.84%"
+        ]
+      ]
+    }
+  ],
+  "title": "Lower-Tail-Weighted Hierarchical Calibration vs Fixed-Budget Poor-Bridge Screening Recall Across 52 FHWA NBI Jurisdictions"
+}
