@@ -1,4 +1,4 @@
-# Status (November 2026)
+# Status (December 2026)
 
 **Stage: working prototype. The phone app is in development.**
 
@@ -24,12 +24,18 @@ Benchmark and audit results for the wider program are summarised in
   verification receipt logged for unexecuted external runs).
 - PhysNDE-Bench v1 catalog audit.
 - Laboratory composite (GFRP) and environmental-shift pilots.
-- Multimodal civil NDE and SHM receipt scorecard (6 committed bundles,
-  9 modality arms: 4 flagged for follow-up, 1 not flagged, 4 insufficient
-  evidence).
+- Multimodal NDE and SHM receipt scorecard (6 committed bundles,
+  9 modality arms — 8 civil, 1 non-civil alloy scope: 4 flagged for follow-up,
+  1 not flagged, 4 insufficient evidence).
 - Internal manuscript drafts assembled for Paper 1, PhysNDE-Bench v1 and
   ElastoWave-NO (unpublished); separate synthetic methodology benchmarks
   remain isolated from real evaluation records.
+- Sixteen modular benchmark, conformal-audit, conflict-abstention,
+  leakage/retrofit confounding, and portfolio VOI verification harnesses
+  committed internally (zero new field performance metrics claimed).
+- Additional internal methodology drafts and pre-registrations assembled
+  (cross-material conformal NDE, multi-bridge SHM/VOI, and audit-benchmark
+  workflows; unpublished pending institutional clearance).
 
 Benchmark and manuscript code is released only after institutional
 clearance.

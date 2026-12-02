@@ -1,7 +1,7 @@
 # Research highlights
 
 A short, public summary of the TremOR research program. Every figure below is
-taken from the group's verified claims record (public summary baseline, November 2026).
+taken from the group's verified claims record (public summary baseline, December 2026).
 Only the `tremor_screen` package in this repository is released code; the
 rest of the program is described here, not published.
 
@@ -79,9 +79,9 @@ fracture case from Vänersborg provides 8 healthy and 6 damaged events.
 
 ### Multimodal civil NDE and SHM receipt scorecard
 
-Across six committed benchmark receipt bundles covering nine civil NDE and
-monitoring modality arms (with author corrections treated as authoritative
-over initial summaries):
+Across six committed benchmark receipt bundles covering nine NDE and
+monitoring modality arms (eight civil arms plus one non-civil metallic alloy
+set, with author corrections treated as authoritative over initial summaries):
 - **Three-state outcomes:** 4 `flagged for follow-up`, 1 `not flagged`, and
   4 `insufficient evidence` (no standalone structural safety or acceptance
   verdicts).
@@ -101,6 +101,28 @@ over initial summaries):
 - Separate calibrated synthetic domain-shift and self-supervised pretraining
   harnesses are maintained strictly for controlled methodology testing and are
   never mixed into real held-out evaluation scores.
+
+### Modular screening and verification harnesses (committed internally)
+
+Sixteen modular Python verification harnesses were added to the internal
+research codebase in November–December 2026 ahead of institutional release
+(zero new field-detection metrics are claimed here):
+
+- **Conformal and non-exchangeable audits:** Cross-material conformal coverage
+  audits (concrete SONREB recalibration, timber, masonry) and
+  bridge-cluster-weighted non-exchangeable leave-one-structure-out evaluation.
+- **Conflict, OOD, and negative-transfer kill gates:** Multi-physics fusion
+  with inter-modality conflict abstention, PBSHM thermal out-of-distribution
+  screening, negative-transfer detection, benchmark leakage and retrofit
+  confounding gates, and Paper 1 receipt/lab-family auditing.
+- **Portfolio triage and isolated synthetic checks:** Portfolio
+  value-of-information triage, external multi-bridge SHM screening pipeline,
+  and isolated synthetic physics and gprMax calibration verification
+  (kept segregated from real held-out evaluation records).
+- Additional internal methodology drafts and pre-registrations (covering
+  cross-material conformal NDE, multimodal SHM value-of-information triage,
+  and audit-benchmark methodology) remain unpublished pending formal review
+  and institutional clearance.
 
 ## Pre-registered field protocol (`PRE-REGISTERED`)
 

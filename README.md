@@ -47,14 +47,23 @@ Verified milestones:
   and manuscript remain private.
 - **CausalSHM-Env pilot:** temporal evaluation under environmental shift
   (air temperature vs. mode 1, `r = -0.563`).
-- **Multimodal civil NDE/SHM scorecard:** 6 committed bundles across 9
-  modality arms audited to strict 3-state outputs (`4 flagged for follow-up`,
-  `1 not flagged`, `4 insufficient evidence` under `n >= 3` sufficiency).
+- **Multimodal NDE/SHM scorecard:** 6 committed bundles across 9
+  NDE/monitoring modality arms (8 civil plus 1 non-civil alloy scope) audited to
+  strict 3-state outputs (`4 flagged for follow-up`, `1 not flagged`,
+  `4 insufficient evidence` under `n >= 3` sufficiency).
+- **Modular screening & audit harnesses:** 16 modular Python verification
+  harnesses committed internally across conformal recalibration,
+  bridge-cluster non-exchangeable leave-one-structure-out evaluation,
+  multi-physics conflict abstention, thermal OOD / negative-transfer kill
+  gates, leakage/retrofit confounding gates, portfolio value-of-information
+  triage, and isolated synthetic physics verification (zero new field detection
+  claims; scripts remain private pending clearance).
 
-Internal manuscript drafts (Paper 1, PhysNDE-Bench v1, ElastoWave-NO) and
-synthetic methodology calibration harnesses remain private until formal
-review and institutional clearance. The public, Apache-2.0 code is the
-`tremor_screen` package below.
+Internal manuscript drafts (Paper 1, PhysNDE-Bench v1, ElastoWave-NO, plus
+cross-material conformal NDE, multi-bridge SHM/VOI, and audit-benchmark
+methodology drafts and pre-registrations) and synthetic methodology calibration
+harnesses remain private until formal review and institutional clearance. The
+public, Apache-2.0 code is the `tremor_screen` package below.
 
 ## How it works
 
