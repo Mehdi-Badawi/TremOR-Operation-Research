@@ -79,9 +79,9 @@ fracture case from Vänersborg provides 8 healthy and 6 damaged events.
 
 ### Multimodal civil NDE and SHM receipt scorecard
 
-Across six committed benchmark receipt bundles covering nine civil NDE and
-monitoring modality arms (with author corrections treated as authoritative
-over initial summaries):
+Across six committed benchmark receipt bundles covering nine NDE and
+monitoring modality arms (eight civil arms plus one non-civil metallic alloy
+set, with author corrections treated as authoritative over initial summaries):
 - **Three-state outcomes:** 4 `flagged for follow-up`, 1 `not flagged`, and
   4 `insufficient evidence` (no standalone structural safety or acceptance
   verdicts).

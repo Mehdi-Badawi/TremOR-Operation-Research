@@ -24,9 +24,9 @@ Benchmark and audit results for the wider program are summarised in
   verification receipt logged for unexecuted external runs).
 - PhysNDE-Bench v1 catalog audit.
 - Laboratory composite (GFRP) and environmental-shift pilots.
-- Multimodal civil NDE and SHM receipt scorecard (6 committed bundles,
-  9 modality arms: 4 flagged for follow-up, 1 not flagged, 4 insufficient
-  evidence).
+- Multimodal NDE and SHM receipt scorecard (6 committed bundles,
+  9 modality arms — 8 civil, 1 non-civil alloy scope: 4 flagged for follow-up,
+  1 not flagged, 4 insufficient evidence).
 - Internal manuscript drafts assembled for Paper 1, PhysNDE-Bench v1 and
   ElastoWave-NO (unpublished); separate synthetic methodology benchmarks
   remain isolated from real evaluation records.
