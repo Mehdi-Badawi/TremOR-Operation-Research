@@ -5,7 +5,8 @@ collaborator availability.
 
 ## Near term
 - Keep the `tremor_screen` reference package tested and documented.
-- Publish benchmark and audit code as institutional clearance allows.
+- Publish modular benchmark, conformal-audit, and conflict-abstention code
+  (16 committed verification harnesses) as institutional clearance allows.
 - Academic specimen collaborations under the
   [data charter](DATA-GOVERNANCE.md): shared specimens and cross-scale
   validation between ultrasonic or coda measurements and low-cost
